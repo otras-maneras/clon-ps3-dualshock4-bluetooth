@@ -1,0 +1,8 @@
+# Archivos solo locales: instaladores, DS4Windows con su config y logs, borradores
+_local/
+
+# Por si acaso
+*.exe
+*.zip
+*.btsnoop
+*.log
